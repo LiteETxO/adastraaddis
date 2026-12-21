@@ -25,8 +25,8 @@ export const scrollScrubTheme: ScrollScrubTheme = {
 const world = (n: string) => ({
   clip: `/assets/world/scene-${n}.mp4`,
   mobileClip: `/assets/world/scene-${n}-mobile.mp4`,
-  mobilePoster: `/assets/world/scene-${n}-mobile-poster.png`,
-  poster: `/assets/world/scene-${n}-poster.png`,
+  mobilePoster: `/assets/world/scene-${n}-mobile-poster.jpg`,
+  poster: `/assets/world/scene-${n}-poster.jpg`,
 });
 
 export const scrollScrubScenes: ScrollScrubScene[] = [
