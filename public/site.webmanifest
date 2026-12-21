@@ -1,0 +1,25 @@
+{
+  "name": "Ad Astra Addis",
+  "short_name": "Ad Astra",
+  "background_color": "#0e1333",
+  "theme_color": "#0e1333",
+  "display": "standalone",
+  "icons": [
+    {
+      "src": "/assets/head/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/head/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/head/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://adastraaddis.com/sitemap.xml
