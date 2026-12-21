@@ -127,7 +127,7 @@ export function Compound() {
   return (
     <section className="aa-section aa-cmp" id="compound" aria-labelledby="cmp-title">
       <div className="aa-cmp__canvas">
-        <img src="/assets/img/aerial.jpg" alt="The compound from the air: main building, leisure wing, plaza and parking" width={1800} height={1069} loading="lazy" />
+        <img src="/assets/img/aerial.jpg" alt="The compound from the air at night: the main building with its LED facade, the leisure wing, the amphitheatre plaza and parking. Concept render." width={1800} height={1013} loading="lazy" />
         <div className="aa-cmp__head">
           <div className="aa-wrap">
             <p className="aa-kicker">The compound</p>
