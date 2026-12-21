@@ -153,3 +153,31 @@ body.aa-body { margin: 0; min-height: 100dvh; background: var(--aa-bg); color: v
 /* The engine's chapter route sits below the site nav instead of under it. */
 .scroll-scrub__route { top: calc(var(--aa-nav-h) - 0.35rem) !important; }
 @media (max-width: 860px) { .scroll-scrub__route { top: calc(var(--aa-nav-h) - 0.5rem) !important; } }
+
+/* Headline builds: words rise into place when the heading enters the viewport (transform only). */
+.aa-words .aa-word-mask { display: inline-block; overflow: hidden; vertical-align: bottom; padding-bottom: 0.08em; margin-bottom: -0.08em; }
+.aa-words .aa-word { display: inline-block; will-change: transform; }
+.aa-words .aa-word--accent { color: var(--aa-gold); }
+.aa-words[data-in="true"] .aa-word { animation: aa-rise 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) both; animation-delay: calc(var(--i) * 70ms); }
+@keyframes aa-rise { from { transform: translateY(110%) rotate(1.5deg); } to { transform: translateY(0) rotate(0); } }
+.aa-lead[data-in="true"] { animation: aa-lift 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) 0.25s both; }
+@keyframes aa-lift { from { transform: translateY(18px); } to { transform: translateY(0); } }
+
+/* Chapter builds over the film: the active chapter's title, body, tags and actions rise in sequence. */
+.scroll-scrub__title, .scroll-scrub__body, .scroll-scrub__tags, .scroll-scrub__actions, .scroll-scrub__kicker { will-change: transform, clip-path; }
+.scroll-scrub[data-active-section="0"] .scroll-scrub__chapter:nth-child(1) .scroll-scrub__copy > *,
+.scroll-scrub[data-active-section="1"] .scroll-scrub__chapter:nth-child(2) .scroll-scrub__copy > *,
+.scroll-scrub[data-active-section="2"] .scroll-scrub__chapter:nth-child(3) .scroll-scrub__copy > *,
+.scroll-scrub[data-active-section="3"] .scroll-scrub__chapter:nth-child(4) .scroll-scrub__copy > *,
+.scroll-scrub[data-active-section="4"] .scroll-scrub__chapter:nth-child(5) .scroll-scrub__copy > * {
+  animation: aa-chapter 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+.scroll-scrub__copy > :nth-child(2) { animation-delay: 0.08s; }
+.scroll-scrub__copy > :nth-child(3) { animation-delay: 0.18s; }
+.scroll-scrub__copy > :nth-child(4) { animation-delay: 0.28s; }
+.scroll-scrub__copy > :nth-child(5) { animation-delay: 0.38s; }
+@keyframes aa-chapter { from { transform: translateY(26px); clip-path: inset(0 0 100% 0); } to { transform: translateY(0); clip-path: inset(0 0 -10% 0); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .aa-words[data-in="true"] .aa-word, .aa-lead[data-in="true"], .scroll-scrub .scroll-scrub__copy > * { animation: none !important; }
+}

@@ -1,6 +1,7 @@
 import { useState } from "react";
 
 import { ENQUIRE_MAIL } from "./ctas";
+import { Headline } from "./reveal";
 
 const LOGO = "/assets/img/logo.png";
 
@@ -41,8 +42,8 @@ export function Experiences() {
   return (
     <section className="aa-section aa-exp" id="experiences" aria-labelledby="exp-title">
       <div className="aa-wrap">
-        <h2 className="aa-h2" id="exp-title">Four worlds under one roof</h2>
-        <p className="aa-lead">Everything the capital does not yet offer at international standard, in one compound. Move over a row to see inside.</p>
+        <Headline className="aa-h2" id="exp-title" text="Four worlds under one roof" />
+        <p className="aa-lead" data-reveal="">Everything the capital does not yet offer at international standard, in one compound. Move over a row to see inside.</p>
         <div className="aa-exp__grid">
           <figure className="aa-exp__figure">
             <img
@@ -87,7 +88,7 @@ export function Cop32() {
   return (
     <section className="aa-section aa-cop" id="cop32" aria-labelledby="cop-title">
       <div className="aa-wrap">
-        <p className="aa-cop__date" id="cop-title">8 to 19 <em>November</em> 2027</p>
+        <Headline as="p" className="aa-cop__date" id="cop-title" text="8 to 19 November 2027" accent="November" />
         <div className="aa-cop__cols">
           <div>
             <h3>Built for COP32</h3>
@@ -131,8 +132,8 @@ export function Compound() {
         <div className="aa-cmp__head">
           <div className="aa-wrap">
             <p className="aa-kicker">The compound</p>
-            <h2 className="aa-h2" id="cmp-title">Two buildings, a plaza and the sky</h2>
-            <p className="aa-lead">A new compound on land allocated by the City: the main building with the immersive and events halls, a leisure wing for KTV, the club and the family zone, and an open-air amphitheatre between them.</p>
+            <Headline className="aa-h2" id="cmp-title" text="Two buildings, a plaza and the sky" />
+            <p className="aa-lead" data-reveal="">A new compound on land allocated by the City: the main building with the immersive and events halls, a leisure wing for KTV, the club and the family zone, and an open-air amphitheatre between them.</p>
           </div>
         </div>
         <ul className="aa-cmp__facts">
@@ -160,8 +161,8 @@ export function DayCycle() {
   return (
     <section className="aa-section aa-day" aria-labelledby="day-title">
       <div className="aa-wrap">
-        <h2 className="aa-h2" id="day-title">From morning coffee to late night</h2>
-        <p className="aa-lead">Families and students by day, culture and dining in the evening, music and nightlife after dark. Hours are indicative and subject to licensing.</p>
+        <Headline className="aa-h2" id="day-title" text="From morning coffee to late night" />
+        <p className="aa-lead" data-reveal="">Families and students by day, culture and dining in the evening, music and nightlife after dark. Hours are indicative and subject to licensing.</p>
         <ul className="aa-day__strip">
           {DAY.map((slot) => (
             <li className="aa-day__card" key={slot.time}>
@@ -183,8 +184,8 @@ export function Partner() {
       <div className="aa-partner__grid">
         <div className="aa-partner__left">
           <img src="/assets/img/exterior-clean.jpg" srcSet="/assets/img/exterior-clean-sm.jpg 900w, /assets/img/exterior-clean.jpg 1800w" sizes="(min-width: 900px) 66vw, 100vw" alt="" width={1800} height={1016} loading="lazy" />
-          <h2 className="aa-h2" id="partner-title">Partner with us</h2>
-          <p className="aa-lead">Investors, operators, artists and the City. Ad Astra Addis is developed by a new Ethiopian project company, and the investment proposal is available on request.</p>
+          <Headline className="aa-h2" id="partner-title" text="Partner with us" />
+          <p className="aa-lead" data-reveal="">Investors, operators, artists and the City. Ad Astra Addis is developed by a new Ethiopian project company, and the investment proposal is available on request.</p>
         </div>
         <div className="aa-partner__right">
           <a className="aa-frame" href={ENQUIRE_MAIL}>

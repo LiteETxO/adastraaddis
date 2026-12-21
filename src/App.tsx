@@ -1,4 +1,5 @@
 import { ScrollScrub } from "@/components/scroll-scrub/scroll-scrub";
+import { MotionObserver } from "@/components/site/reveal";
 import { Compound, Cop32, DayCycle, Experiences, Footer, Nav, Partner } from "@/components/site/sections";
 import { scrollScrubScenes, scrollScrubTheme } from "@/scroll-scrub-scenes";
 
@@ -17,6 +18,7 @@ export function App() {
         <Partner />
       </main>
       <Footer />
+      <MotionObserver />
     </>
   );
 }
